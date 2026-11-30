@@ -7,20 +7,8 @@ test_cases:
     IBIZA_MISFIRES_C1: 8499
   response: 7E80562114F2133
 - expected_values:
-    IBIZA_MISFIRES_C1: 8500
-  response: 7E80562114F2134
-- expected_values:
-    IBIZA_MISFIRES_C1: 8503
-  response: 7E80562114F2137
-- expected_values:
-    IBIZA_MISFIRES_C1: 8511
-  response: 7E80562114F213F
-- expected_values:
-    IBIZA_MISFIRES_C1: 8515
-  response: 7E80562114F2143
-- expected_values:
-    IBIZA_MISFIRES_C1: 8517
-  response: 7E80562114F2145
-- expected_values:
     IBIZA_MISFIRES_C1: 9088
   response: 7E80562114F2380
+- expected_values:
+    IBIZA_MISFIRES_C1: 9175
+  response: 7E80562114F23D7

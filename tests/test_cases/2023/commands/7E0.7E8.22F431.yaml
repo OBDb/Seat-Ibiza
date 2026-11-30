@@ -4,26 +4,11 @@ test_cases:
     IBIZA_CLR_DIST: 199
   response: 7E80562F43100C7
 - expected_values:
-    IBIZA_CLR_DIST: 200
-  response: 7E80562F43100C8
-- expected_values:
-    IBIZA_CLR_DIST: 201
-  response: 7E80562F43100C9
-- expected_values:
-    IBIZA_CLR_DIST: 202
-  response: 7E80562F43100CA
-- expected_values:
     IBIZA_CLR_DIST: 287
   response: 7E80562F431011F
-- expected_values:
-    IBIZA_CLR_DIST: 295
-  response: 7E80562F4310127
-- expected_values:
-    IBIZA_CLR_DIST: 321
-  response: 7E80562F4310141
 - expected_values:
     IBIZA_CLR_DIST: 1114
   response: 7E80562F431045A
 - expected_values:
-    IBIZA_CLR_DIST: 1148
-  response: 7E80562F431047C
+    IBIZA_CLR_DIST: 1270
+  response: 7E80562F43104F6

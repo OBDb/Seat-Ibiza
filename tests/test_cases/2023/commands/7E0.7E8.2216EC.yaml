@@ -4,8 +4,8 @@ test_cases:
     IBIZA_CHG_P_REGULATOR_LO: 3270.4
   response: 7E8056216EC3FE0
 - expected_values:
-    IBIZA_CHG_P_REGULATOR_LO: 3286.4
-  response: 7E8056216EC4030
-- expected_values:
     IBIZA_CHG_P_REGULATOR_LO: 3327.8
   response: 7E8056216EC40FF
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3328.6
+  response: 7E8056216EC4103

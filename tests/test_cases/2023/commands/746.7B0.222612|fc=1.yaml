@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     IBIZA_CLIMATE_T_AFTER_EVAP: 0.666
   response: 7B00562261202B2
+- expected_values:
+    IBIZA_CLIMATE_T_AFTER_EVAP: 0.666
+  response: 7B00562261202EE

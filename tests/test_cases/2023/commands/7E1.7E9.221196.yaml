@@ -1,6 +1,9 @@
 command_id: 7E1.7E9.221196
 test_cases:
 - expected_values:
+    IBIZA_MQB_TCM_HYBRID_T: 537592331
+  response: 7E907621196200B020B
+- expected_values:
     IBIZA_MQB_TCM_HYBRID_T: 2919928074
   response: 7E907621196AE0A910A
 - expected_values:

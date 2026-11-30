@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     IBIZA_PQ35_PRE_INJ_2_DURATION: 0
   response: 7E8056214D10000
+- expected_values:
+    IBIZA_PQ35_PRE_INJ_2_DURATION: -11.06
+  response: 7E8056214D193FE

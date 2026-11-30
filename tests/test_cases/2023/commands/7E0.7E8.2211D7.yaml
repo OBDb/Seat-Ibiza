@@ -7,8 +7,8 @@ test_cases:
     IBIZA_HIGH_FUEL_P_CMD: 5.502
   response: 7E8056211D72AFC
 - expected_values:
-    IBIZA_HIGH_FUEL_P_CMD: 7.686
-  response: 7E8056211D73C0C
+    IBIZA_HIGH_FUEL_P_CMD: 7.554
+  response: 7E8056211D73B04
 - expected_values:
     IBIZA_HIGH_FUEL_P_CMD: 8.75
   response: 7E8056211D7445C

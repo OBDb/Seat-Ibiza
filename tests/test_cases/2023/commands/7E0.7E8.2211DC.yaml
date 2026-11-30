@@ -4,8 +4,8 @@ test_cases:
     IBIZA_INT_MANIFOLD_P_RAW: 0.9375
   response: 7E8056211DC0CBA
 - expected_values:
-    IBIZA_INT_MANIFOLD_P_RAW: 1.01562
-  response: 7E8056211DC0DFE
+    IBIZA_INT_MANIFOLD_P_RAW: 0.9375
+  response: 7E8056211DC0CFF
 - expected_values:
     IBIZA_INT_MANIFOLD_P_RAW: 1.09375
   response: 7E8056211DC0ECE

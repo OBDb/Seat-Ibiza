@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2215B8|din=03
 test_cases:
 - expected_values:
+    IBIZA_MQB_DPF_DIFF_P_DYNAMIC_OFFSET: 4838
+  response: 7E8056215B812E6
+- expected_values:
     IBIZA_MQB_DPF_DIFF_P_DYNAMIC_OFFSET: 5211
   response: 7E8056215B8145B

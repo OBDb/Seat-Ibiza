@@ -4,6 +4,9 @@ test_cases:
     IBIZA_PQ35_GANGSTELLER_C_ADAPT_NEUTRALPOS: 0.09
   response: 7E9056210A00900
 - expected_values:
+    IBIZA_PQ35_GANGSTELLER_C_ADAPT_NEUTRALPOS: 0.1
+  response: 7E9056210A00A00
+- expected_values:
     IBIZA_PQ35_GANGSTELLER_C_ADAPT_NEUTRALPOS: 0.11
   response: 7E9056210A00B00
 - expected_values:

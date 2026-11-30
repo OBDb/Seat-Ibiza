@@ -4,6 +4,9 @@ test_cases:
     IBIZA_LONGITUDINAL_ACCEL: 0
   response: 7E8056215CF0000
 - expected_values:
+    IBIZA_LONGITUDINAL_ACCEL: 0.218
+  response: 7E8056215CF00DA
+- expected_values:
     IBIZA_LONGITUDINAL_ACCEL: 0.25
   response: 7E8056215CF00FA
 - expected_values:

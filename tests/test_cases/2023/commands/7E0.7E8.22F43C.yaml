@@ -4,8 +4,8 @@ test_cases:
     IBIZA_EXH_GAS_T: 378.8
   response: 7E80562F43C105C
 - expected_values:
-    IBIZA_EXH_GAS_T: 473.7
-  response: 7E80562F43C1411
+    IBIZA_EXH_GAS_T: 472.6
+  response: 7E80562F43C1406
 - expected_values:
     IBIZA_EXH_GAS_T: 599.7
   response: 7E80562F43C18FD

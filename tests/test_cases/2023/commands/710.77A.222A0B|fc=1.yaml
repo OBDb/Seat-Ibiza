@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     IBIZA_BAT_T: 30
   response: 77A04622A0B46
+- expected_values:
+    IBIZA_BAT_T: 34
+  response: 77A04622A0B4A

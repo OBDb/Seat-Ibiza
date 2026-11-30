@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221216
 test_cases:
 - expected_values:
+    IBIZA_REL_LOAD: 11.8608
+  response: 7E80562121601FA
+- expected_values:
     IBIZA_REL_LOAD: 12.65777
   response: 7E805621216021C
-- expected_values:
-    IBIZA_REL_LOAD: 17.79119
-  response: 7E80562121602F7
 - expected_values:
     IBIZA_REL_LOAD: 18.18968
   response: '7E8056212160308'

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     IBIZA_NUM_ENG_STARTS: 2978
   response: 7E8056229980BA2
+- expected_values:
+    IBIZA_NUM_ENG_STARTS: 2997
+  response: 7E8056229980BB5

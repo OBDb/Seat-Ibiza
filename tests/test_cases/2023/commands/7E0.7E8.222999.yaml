@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     IBIZA_NUM_AUTOMATIC_ENG: 18667
   response: 7E80562299948EB
+- expected_values:
+    IBIZA_NUM_AUTOMATIC_ENG: 18826
+  response: 7E805622999498A

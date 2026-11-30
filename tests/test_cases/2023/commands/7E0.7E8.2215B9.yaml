@@ -4,5 +4,8 @@ test_cases:
     IBIZA_OIL_LEVEL_AVG: 19.04
   response: 7E8056215B91298
 - expected_values:
+    IBIZA_OIL_LEVEL_AVG: 19.804
+  response: 7E8056215B91357
+- expected_values:
     IBIZA_OIL_LEVEL_AVG: 20.856
   response: 7E8056215B9145E

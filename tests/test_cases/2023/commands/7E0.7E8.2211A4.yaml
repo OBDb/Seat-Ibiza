@@ -4,8 +4,8 @@ test_cases:
     IBIZA_FUEL_PMP_CMD_DUTY: 3.99932
   response: 7E8056211A40A3D
 - expected_values:
-    IBIZA_FUEL_PMP_CMD_DUTY: 44.51281
-  response: 7E8056211A471F4
+    IBIZA_FUEL_PMP_CMD_DUTY: 43.73766
+  response: 7E8056211A46FF8
 - expected_values:
     IBIZA_FUEL_PMP_CMD_DUTY: 44.92174
   response: 7E8056211A47300

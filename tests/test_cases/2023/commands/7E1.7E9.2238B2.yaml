@@ -19,6 +19,9 @@ test_cases:
     IBIZA_PQ35_CENTRIFUGAL_OIL_T: 26
   response: 7E9056238B21A00
 - expected_values:
+    IBIZA_PQ35_CENTRIFUGAL_OIL_T: 33
+  response: 7E9056238B22100
+- expected_values:
     IBIZA_PQ35_CENTRIFUGAL_OIL_T: 43
   response: 7E9056238B22B00
 - expected_values:

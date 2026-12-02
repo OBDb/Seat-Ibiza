@@ -16,8 +16,8 @@ test_cases:
     IBIZA_FR_VSS_V2: 0
   response: |-
     77D100F621801000002
-    77D2100070108DC094C
-    77D2208FEAAAAAAAAAA
+    77D2100070102E20330
+    77D2202FEAAAAAAAAAA
 - expected_values:
     IBIZA_FR_VSS_V2: 0
   response: |-

@@ -4,6 +4,9 @@ test_cases:
     IBIZA_CAM_ADPT_INT_BANK_1: 0.02197
   response: '7E8056211250001'
 - expected_values:
+    IBIZA_CAM_ADPT_INT_BANK_1: 0.10986
+  response: '7E8056211250005'
+- expected_values:
     IBIZA_CAM_ADPT_INT_BANK_1: 0.21973
   response: 7E805621125000A
 - expected_values:

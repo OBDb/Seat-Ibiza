@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22171C
 test_cases:
 - expected_values:
-    IBIZA_BASIC_CORR_FACTOR_4: 0.99269
-  response: 7E80562171C1FC5
+    IBIZA_BASIC_CORR_FACTOR_4: 0.99049
+  response: 7E80562171C1FB3
 - expected_values:
     IBIZA_BASIC_CORR_FACTOR_4: 0.99977
   response: 7E80562171C1FFF

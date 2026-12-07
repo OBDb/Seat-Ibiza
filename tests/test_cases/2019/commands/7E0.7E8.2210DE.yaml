@@ -7,6 +7,9 @@ test_cases:
     IBIZA_PQ35_INJ_4_RAIL_P_3: 0.00435
   response: 7E8056210DE0057
 - expected_values:
+    IBIZA_PQ35_INJ_4_RAIL_P_3: 0.0087
+  response: 7E8056210DE00AE
+- expected_values:
     IBIZA_PQ35_INJ_4_RAIL_P_3: -0.0284
   response: 7E8056210DEFDC8
 - expected_values:

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     IBIZA_BAT_SENSOR_T: 11
   response: 77A04622A0A33
+- expected_values:
+    IBIZA_BAT_SENSOR_T: 21
+  response: 77A04622A0A3D

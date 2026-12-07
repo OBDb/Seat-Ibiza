@@ -31,6 +31,12 @@ test_cases:
     77D100C6218160010A0
     77D21001EFFFF004FAA
 - expected_values:
+    IBIZA_AIR_GAB_VACUUM_SNS: 71
+    IBIZA_BRAKE_P_SNS: 42.62
+  response: |-
+    77D100C6218160010A6
+    77D21001EFFFF0047AA
+- expected_values:
     IBIZA_AIR_GAB_VACUUM_SNS: 79
     IBIZA_BRAKE_P_SNS: 50.24
   response: |-

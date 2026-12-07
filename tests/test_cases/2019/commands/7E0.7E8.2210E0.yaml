@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2210E0
 test_cases:
 - expected_values:
-    IBIZA_ODO_7E0: 134212
-  response: 7E8076210E000020C44
-- expected_values:
     IBIZA_ODO_7E0: 134216
   response: 7E8076210E000020C48
 - expected_values:
     IBIZA_ODO_7E0: 134244
   response: 7E8076210E000020C64
+- expected_values:
+    IBIZA_ODO_7E0: 134404
+  response: 7E8076210E000020D04

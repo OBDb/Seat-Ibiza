@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     IBIZA_EXH_CAM_ADPT_BIAS: -13.49142
   response: 7E80562174AFD9A
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -9.71207
+  response: 7E80562174AFE46

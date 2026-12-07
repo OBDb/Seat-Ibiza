@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22102B
 test_cases:
 - expected_values:
-    IBIZA_ACCEL_PEDAL_SENS_2_V: 391.8
-  response: 7E80562102B07A7
+    IBIZA_ACCEL_PEDAL_SENS_2_V: 366.2
+  response: 7E80562102B0727
 - expected_values:
     IBIZA_ACCEL_PEDAL_SENS_2_V: 415
   response: 7E80562102B081B

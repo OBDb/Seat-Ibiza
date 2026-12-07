@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
-    IBIZA_RUNTM: 689
-  response: 7E80562F41F02B1
+    IBIZA_RUNTM: 67
+  response: 7E80562F41F0043
 - expected_values:
     IBIZA_RUNTM: 1779
   response: 7E80562F41F06F3

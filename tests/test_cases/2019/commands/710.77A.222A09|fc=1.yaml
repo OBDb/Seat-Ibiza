@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     IBIZA_BAT_I: 3.136
   response: 77A07622A0900000C40
+- expected_values:
+    IBIZA_BAT_I: 8.283
+  response: 77A07622A090000205B

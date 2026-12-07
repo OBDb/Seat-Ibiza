@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     IBIZA_MISFIRES_C3: 16612
   response: 7E80562115040E4
+- expected_values:
+    IBIZA_MISFIRES_C3: 16616
+  response: 7E80562115040E8

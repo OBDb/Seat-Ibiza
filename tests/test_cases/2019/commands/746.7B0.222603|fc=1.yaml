@@ -1,0 +1,14 @@
+command_id: 746.7B0.222603|fc=1
+test_cases:
+- expected_values:
+    IBIZA_CLIMATE_A_C_COMP_SPD: 2900
+  response: 7B0046226031D
+- expected_values:
+    IBIZA_CLIMATE_A_C_COMP_SPD: 5100
+  response: 7B00462260333
+- expected_values:
+    IBIZA_CLIMATE_A_C_COMP_SPD: 5200
+  response: 7B00462260334
+- expected_values:
+    IBIZA_CLIMATE_A_C_COMP_SPD: 5500
+  response: 7B00462260337

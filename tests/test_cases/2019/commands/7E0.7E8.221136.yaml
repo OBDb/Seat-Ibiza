@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    IBIZA_HEIGHT_CORR: 1.00396
+  response: '7E8056211364041'
+- expected_values:
+    IBIZA_HEIGHT_CORR: 1.01403
+  response: 7E80562113640E6
+- expected_values:
+    IBIZA_HEIGHT_CORR: 1.01653
+  response: 7E805621136410F

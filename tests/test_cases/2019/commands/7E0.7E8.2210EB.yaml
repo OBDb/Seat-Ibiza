@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    IBIZA_CRANK_ROT_ANG: 47.8
+  response: 7E8056210EB01DE
+- expected_values:
+    IBIZA_CRANK_ROT_ANG: 77.9
+  response: 7E8056210EB030B
+- expected_values:
+    IBIZA_CRANK_ROT_ANG: 120
+  response: 7E8056210EB04B0

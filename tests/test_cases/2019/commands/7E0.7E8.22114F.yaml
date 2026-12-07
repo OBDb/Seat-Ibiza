@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22114F
+test_cases:
+- expected_values:
+    IBIZA_MISFIRES_C1: 18774
+  response: 7E80562114F4956

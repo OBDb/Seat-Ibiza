@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22159F
+test_cases:
+- expected_values:
+    IBIZA_HIGH_FUEL_P_ACT: 3.7885
+  response: 7E80562159F1D99
+- expected_values:
+    IBIZA_HIGH_FUEL_P_ACT: 8.432
+  response: 7E80562159F41E0
+- expected_values:
+    IBIZA_HIGH_FUEL_P_ACT: 8.7085
+  response: 7E80562159F4409
+- expected_values:
+    IBIZA_HIGH_FUEL_P_ACT: 8.7485
+  response: 7E80562159F4459

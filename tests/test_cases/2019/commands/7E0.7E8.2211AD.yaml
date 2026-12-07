@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    IBIZA_MAF_CMD: 6.6
+  response: 7E8056211AD0042
+- expected_values:
+    IBIZA_MAF_CMD: 25.1
+  response: 7E8056211AD00FB
+- expected_values:
+    IBIZA_MAF_CMD: 27.8
+  response: 7E8056211AD0116
+- expected_values:
+    IBIZA_MAF_CMD: 127
+  response: 7E8056211AD04F6

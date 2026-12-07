@@ -1,0 +1,20 @@
+command_id: 710.77A.222A07|fc=1
+test_cases:
+- expected_values:
+    IBIZA_BAT_V_2A07: 13.195
+  response: 77A05622A0723EB
+- expected_values:
+    IBIZA_BAT_V_2A07: 13.196
+  response: 77A05622A0723EC
+- expected_values:
+    IBIZA_BAT_V_2A07: 13.366
+  response: 77A05622A072496
+- expected_values:
+    IBIZA_BAT_V_2A07: 13.387
+  response: 77A05622A0724AB
+- expected_values:
+    IBIZA_BAT_V_2A07: 14.886
+  response: 77A05622A072A86
+- expected_values:
+    IBIZA_BAT_V_2A07: 14.89
+  response: 77A05622A072A8A

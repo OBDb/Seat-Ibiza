@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    IBIZA_FUEL_PMP_CMD_DUTY: 3.99932
+  response: 7E8056211A40A3D
+- expected_values:
+    IBIZA_FUEL_PMP_CMD_DUTY: 41.78302
+  response: 7E8056211A46AF7
+- expected_values:
+    IBIZA_FUEL_PMP_CMD_DUTY: 48.92869
+  response: 7E8056211A47D42

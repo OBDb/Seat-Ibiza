@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221026
+test_cases:
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 0
+  response: '7E8056210260000'
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 10.7
+  response: 7E805621026006B
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 13.2
+  response: '7E8056210260084'
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 328.6
+  response: 7E8056210260CD6
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 530.9
+  response: 7E80562102614BD
+- expected_values:
+    IBIZA_MQB_MAF_1_B1_RAW: 612.6
+  response: 7E80562102617EE

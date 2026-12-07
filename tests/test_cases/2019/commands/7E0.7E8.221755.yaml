@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221755
+test_cases:
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_SENS: 3.55963
+  response: 7E80562175500A2

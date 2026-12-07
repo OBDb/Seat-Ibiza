@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222AFB
+test_cases:
+- expected_values:
+    IBIZA_GPF_BLOCKAGE_RATE_CALC: 0.93438
+  response: 7E805622AFB04AC
+- expected_values:
+    IBIZA_GPF_BLOCKAGE_RATE_CALC: 0.93672
+  response: 7E805622AFB04AF
+- expected_values:
+    IBIZA_GPF_BLOCKAGE_RATE_CALC: 0.93828
+  response: 7E805622AFB04B1
+- expected_values:
+    IBIZA_GPF_BLOCKAGE_RATE_CALC: 0.93906
+  response: 7E805622AFB04B2
+- expected_values:
+    IBIZA_GPF_BLOCKAGE_RATE_CALC: 0.93984
+  response: 7E805622AFB04B3

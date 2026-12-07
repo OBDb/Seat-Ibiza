@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210D6
+test_cases:
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.005
+  response: 7E8056210D6FF9C
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.0047
+  response: 7E8056210D6FFA2
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.0046
+  response: 7E8056210D6FFA4
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.0045
+  response: 7E8056210D6FFA6
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.0043
+  response: 7E8056210D6FFAA
+- expected_values:
+    IBIZA_PQ35_INJ_1_RAIL_P_2: -0.0042
+  response: 7E8056210D6FFAC

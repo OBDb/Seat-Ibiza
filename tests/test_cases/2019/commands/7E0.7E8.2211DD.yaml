@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    IBIZA_INT_MANIFOLD_P_CMD: 241.17188
+  response: 7E8056211DD0C0F
+- expected_values:
+    IBIZA_INT_MANIFOLD_P_CMD: 1478.98438
+  response: 7E8056211DD49F3

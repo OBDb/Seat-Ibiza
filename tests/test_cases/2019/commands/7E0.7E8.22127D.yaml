@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22127D
+test_cases:
+- expected_values:
+    IBIZA_VARIABLE_VLV_TIM_INT_1: 0
+  response: 7E80562127D0000
+- expected_values:
+    IBIZA_VARIABLE_VLV_TIM_INT_1: 67.14166
+  response: 7E80562127D55F1
+- expected_values:
+    IBIZA_VARIABLE_VLV_TIM_INT_1: 67.74896
+  response: 7E80562127D56B8
+- expected_values:
+    IBIZA_VARIABLE_VLV_TIM_INT_1: 94.72952
+  response: 7E80562127D7941

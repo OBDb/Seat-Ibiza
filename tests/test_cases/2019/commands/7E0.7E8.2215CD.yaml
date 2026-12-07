@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215CD
+test_cases:
+- expected_values:
+    IBIZA_ECT_RADIATOR_OUTLET_V_1: 7.6
+  response: 7E8056215CD0AF7
+- expected_values:
+    IBIZA_ECT_RADIATOR_OUTLET_V_1: 8.8
+  response: 7E8056215CD0B03

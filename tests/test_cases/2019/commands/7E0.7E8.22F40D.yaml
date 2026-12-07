@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F40D
+test_cases:
+- expected_values:
+    IBIZA_VSS: 0
+  response: 7E80462F40D00
+- expected_values:
+    IBIZA_VSS: 43
+  response: 7E80462F40D2B
+- expected_values:
+    IBIZA_VSS: 78
+  response: 7E80462F40D4E
+- expected_values:
+    IBIZA_VSS: 93
+  response: 7E80462F40D5D
+- expected_values:
+    IBIZA_VSS: 97
+  response: 7E80462F40D61
+- expected_values:
+    IBIZA_VSS: 98
+  response: 7E80462F40D62
+- expected_values:
+    IBIZA_VSS: 100
+  response: 7E80462F40D64
+- expected_values:
+    IBIZA_VSS: 101
+  response: 7E80462F40D65
+- expected_values:
+    IBIZA_VSS: 104
+  response: 7E80462F40D68

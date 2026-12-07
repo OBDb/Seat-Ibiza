@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    IBIZA_NUM_INJECTIONS: 0
+  response: 7E80562430E0000
+- expected_values:
+    IBIZA_NUM_INJECTIONS: 16623
+  response: 7E80562430E40EF
+- expected_values:
+    IBIZA_NUM_INJECTIONS: 37016
+  response: 7E80562430E9098
+- expected_values:
+    IBIZA_NUM_INJECTIONS: 63253
+  response: 7E80562430EF715

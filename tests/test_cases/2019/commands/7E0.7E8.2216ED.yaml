@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2216ED
+test_cases:
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_HI: 139.6
+  response: 7E8056216ED02BA
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_HI: 149.2
+  response: 7E8056216ED02EA
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_HI: 155.4
+  response: 7E8056216ED0309
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_HI: 163.2
+  response: 7E8056216ED0330

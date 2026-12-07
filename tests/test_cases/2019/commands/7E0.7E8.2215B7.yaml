@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2215B7
 test_cases:
 - expected_values:
-    IBIZA_ENG_OIL_SUMP_T: 159.74
-  response: 7E8056215B70D73
+    IBIZA_ENG_OIL_SUMP_T: 69.38
+  response: 7E8056215B70B7D
 - expected_values:
     IBIZA_ENG_OIL_SUMP_T: 184.76
   response: 7E8056215B70DFE

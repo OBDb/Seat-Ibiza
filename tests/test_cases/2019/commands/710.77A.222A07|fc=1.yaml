@@ -7,6 +7,9 @@ test_cases:
     IBIZA_BAT_V_2A07: 13.196
   response: 77A05622A0723EC
 - expected_values:
+    IBIZA_BAT_V_2A07: 13.35
+  response: 77A05622A072486
+- expected_values:
     IBIZA_BAT_V_2A07: 13.366
   response: 77A05622A072496
 - expected_values:

@@ -4,29 +4,8 @@ test_cases:
     IBIZA_IAT_INT_MANIFOLD_RAW: 19.5
   response: 7E8046215C05A
 - expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 21.75
-  response: 7E8046215C05D
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 22.5
-  response: 7E8046215C05E
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 23.25
-  response: 7E8046215C05F
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 24
-  response: 7E8046215C060
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 24.75
-  response: 7E8046215C061
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 25.5
-  response: 7E8046215C062
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 26.25
-  response: 7E8046215C063
-- expected_values:
-    IBIZA_IAT_INT_MANIFOLD_RAW: 27
-  response: 7E8046215C064
+    IBIZA_IAT_INT_MANIFOLD_RAW: 20.25
+  response: 7E8046215C05B
 - expected_values:
     IBIZA_IAT_INT_MANIFOLD_RAW: 27.75
   response: 7E8046215C065

@@ -1,6 +1,12 @@
 command_id: 713.77D.221801|fc=1
 test_cases:
 - expected_values:
+    IBIZA_FR_VSS_V2: 0
+  response: |-
+    77D100F621801000002
+    77D2100000000000000
+    77D220000AAAAAAAAAA
+- expected_values:
     IBIZA_FR_VSS_V2: 92.4
   response: |-
     77D100F621801039C02

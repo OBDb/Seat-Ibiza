@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     IBIZA_LONG_TERM_THROTTLE: 1.07446
   response: 7E80562113A44C4
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.0791
+  response: 7E80562113A4510

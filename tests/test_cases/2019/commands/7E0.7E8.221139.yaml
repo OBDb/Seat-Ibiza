@@ -10,5 +10,8 @@ test_cases:
     IBIZA_MEAN_INJ_QUANTITY: 163.84
   response: '7E8056211394000'
 - expected_values:
+    IBIZA_MEAN_INJ_QUANTITY: 167.18
+  response: 7E805621139414E
+- expected_values:
     IBIZA_MEAN_INJ_QUANTITY: 204.8
   response: '7E8056211395000'

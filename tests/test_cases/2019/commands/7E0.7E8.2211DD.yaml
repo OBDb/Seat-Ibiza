@@ -4,5 +4,8 @@ test_cases:
     IBIZA_INT_MANIFOLD_P_CMD: 241.17188
   response: 7E8056211DD0C0F
 - expected_values:
+    IBIZA_INT_MANIFOLD_P_CMD: 397.8125
+  response: 7E8056211DD13E4
+- expected_values:
     IBIZA_INT_MANIFOLD_P_CMD: 1478.98438
   response: 7E8056211DD49F3

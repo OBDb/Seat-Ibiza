@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     IBIZA_MISFIRES__CYL__4: 16346
   response: 7E8056211513FDA
+- expected_values:
+    IBIZA_MISFIRES__CYL__4: 16348
+  response: 7E8056211513FDC

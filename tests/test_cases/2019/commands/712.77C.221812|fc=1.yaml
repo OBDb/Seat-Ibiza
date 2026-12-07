@@ -1,0 +1,23 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 0
+  response: 77C056218121770
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 0.625
+  response: 77C056218121775
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 0.75
+  response: 77C056218121776
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 2
+  response: 77C056218121780
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 4.75
+  response: 77C056218121796
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 7.875
+  response: 77C0562181217AF
+- expected_values:
+    IBIZA_STEER_WHEEL_ANGLE: 13.75
+  response: 77C0562181217DE

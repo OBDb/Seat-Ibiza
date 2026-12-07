@@ -1,0 +1,23 @@
+command_id: 714.77E.222203
+test_cases:
+- expected_values:
+    IBIZA_ODO: 134212
+  response: 77E06622203020C44
+- expected_values:
+    IBIZA_ODO: 134227
+  response: 77E06622203020C53
+- expected_values:
+    IBIZA_ODO: 134232
+  response: 77E06622203020C58
+- expected_values:
+    IBIZA_ODO: 134235
+  response: 77E06622203020C5B
+- expected_values:
+    IBIZA_ODO: 134237
+  response: 77E06622203020C5D
+- expected_values:
+    IBIZA_ODO: 134239
+  response: 77E06622203020C5F
+- expected_values:
+    IBIZA_ODO: 134243
+  response: 77E06622203020C63

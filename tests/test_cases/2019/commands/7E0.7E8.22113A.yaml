@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22113A
+test_cases:
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07281
+  response: 7E80562113A44A9
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07294
+  response: 7E80562113A44AB
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07342
+  response: 7E80562113A44B3
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07349
+  response: 7E80562113A44B4
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07355
+  response: 7E80562113A44B5
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07434
+  response: 7E80562113A44C2
+- expected_values:
+    IBIZA_LONG_TERM_THROTTLE: 1.07446
+  response: 7E80562113A44C4

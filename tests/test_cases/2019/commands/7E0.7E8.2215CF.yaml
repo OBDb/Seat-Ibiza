@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215CF
+test_cases:
+- expected_values:
+    IBIZA_LONGITUDINAL_ACCEL: 0.062
+  response: 7E8056215CF003E
+- expected_values:
+    IBIZA_LONGITUDINAL_ACCEL: 0.218
+  response: 7E8056215CF00DA
+- expected_values:
+    IBIZA_LONGITUDINAL_ACCEL: -0.469
+  response: 7E8056215CFFE2B
+- expected_values:
+    IBIZA_LONGITUDINAL_ACCEL: -0.157
+  response: 7E8056215CFFF63

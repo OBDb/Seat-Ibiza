@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    IBIZA_OPEN_CAM_SHFT_ANG: 0
+  response: 7E8056210EA0000
+- expected_values:
+    IBIZA_OPEN_CAM_SHFT_ANG: -27.2
+  response: 7E8056210EAFEF0
+- expected_values:
+    IBIZA_OPEN_CAM_SHFT_ANG: -25.5
+  response: 7E8056210EAFF01

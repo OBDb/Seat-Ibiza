@@ -1,0 +1,11 @@
+command_id: 746.7B0.222609|fc=1
+test_cases:
+- expected_values:
+    IBIZA_AAT_746: 7.5
+  response: 7B00462260973
+- expected_values:
+    IBIZA_AAT_746: 8
+  response: 7B00462260974
+- expected_values:
+    IBIZA_AAT_746: 8.5
+  response: 7B00462260975

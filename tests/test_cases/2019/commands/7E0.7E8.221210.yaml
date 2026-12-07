@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221210
+test_cases:
+- expected_values:
+    IBIZA_KNOCK_SENS_CYL_4: 1.01829
+  response: 7E80562121000D2
+- expected_values:
+    IBIZA_KNOCK_SENS_CYL_4: 1.98324
+  response: '7E8056212100199'
+- expected_values:
+    IBIZA_KNOCK_SENS_CYL_4: 2.53117
+  response: 7E805621210020A
+- expected_values:
+    IBIZA_KNOCK_SENS_CYL_4: 3.5931
+  response: 7E80562121002E5
+- expected_values:
+    IBIZA_KNOCK_SENS_CYL_4: 6.71101
+  response: '7E8056212100568'

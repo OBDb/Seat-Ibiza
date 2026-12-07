@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222998
+test_cases:
+- expected_values:
+    IBIZA_NUM_ENG_STARTS: 11777
+  response: 7E8056229982E01

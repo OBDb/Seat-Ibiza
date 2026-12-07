@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    IBIZA_REQ_TQ_AMOUNT: 0
+  response: 7E8056210BE0000
+- expected_values:
+    IBIZA_REQ_TQ_AMOUNT: 0.1
+  response: 7E8056210BE0001
+- expected_values:
+    IBIZA_REQ_TQ_AMOUNT: 0.2
+  response: 7E8056210BE0002
+- expected_values:
+    IBIZA_REQ_TQ_AMOUNT: 0.3
+  response: 7E8056210BE0003

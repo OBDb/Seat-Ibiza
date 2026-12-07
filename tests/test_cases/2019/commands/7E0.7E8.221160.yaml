@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    IBIZA_ODO_HD: 133708.016
+  response: 7E80762116007F838F0
+- expected_values:
+    IBIZA_ODO_HD: 133723.637
+  response: 7E80762116007F875F5
+- expected_values:
+    IBIZA_ODO_HD: 133724.673
+  response: 7E80762116007F87A01
+- expected_values:
+    IBIZA_ODO_HD: 133738.447
+  response: 7E80762116007F8AFCF

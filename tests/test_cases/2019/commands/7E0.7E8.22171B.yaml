@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22171B
+test_cases:
+- expected_values:
+    IBIZA_BASIC_CORR_FACTOR_3: 0.98854
+  response: 7E80562171B1FA3
+- expected_values:
+    IBIZA_BASIC_CORR_FACTOR_3: 0.99879
+  response: 7E80562171B1FF7

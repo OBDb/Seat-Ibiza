@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211A3
+test_cases:
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 0
+  response: 7E8046211A300
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 18.43137
+  response: 7E8046211A32F
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 59.21569
+  response: 7E8046211A397
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 80
+  response: 7E8046211A3CC
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 83.13725
+  response: 7E8046211A3D4
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 85.09804
+  response: 7E8046211A3D9
+- expected_values:
+    IBIZA_EA888B_BOOST_P_CMD: 91.37255
+  response: 7E8046211A3E9

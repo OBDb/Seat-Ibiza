@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2216EE
+test_cases:
+- expected_values:
+    IBIZA_BOOST_P_ACTUATOR_CMD: 17.30927
+  response: 7E8056216EE058A
+- expected_values:
+    IBIZA_BOOST_P_ACTUATOR_CMD: 18.0905
+  response: 7E8056216EE05CA
+- expected_values:
+    IBIZA_BOOST_P_ACTUATOR_CMD: 75.92641
+  response: 7E8056216EE184C
+- expected_values:
+    IBIZA_BOOST_P_ACTUATOR_CMD: 89.61025
+  response: 7E8056216EE1CAD

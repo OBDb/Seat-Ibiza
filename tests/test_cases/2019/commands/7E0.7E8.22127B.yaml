@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22127B
+test_cases:
+- expected_values:
+    IBIZA_CAM_ADJ_EXH: 0
+  response: 7E80562127B0000
+- expected_values:
+    IBIZA_CAM_ADJ_EXH: 33.92691
+  response: 7E80562127B56DA
+- expected_values:
+    IBIZA_CAM_ADJ_EXH: 48.74189
+  response: 7E80562127B7CC7

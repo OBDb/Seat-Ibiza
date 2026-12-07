@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222089|din=03
+test_cases:
+- expected_values:
+    IBIZA_TIME_SINCE_REGEN: 65535
+  response: 7E805622089FFFF

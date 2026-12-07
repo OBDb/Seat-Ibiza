@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22208D|din=03
+test_cases:
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CB70D
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CD917
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CE4E8
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CF0C4
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CF892
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.6
+  response: 7E80762208D059CFD47
+- expected_values:
+    IBIZA_DIST_SINCE_REGEN: 143.7
+  response: 7E80762208D059D07FB

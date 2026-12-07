@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221373
+test_cases:
+- expected_values:
+    IBIZA_CAM_ADJ_INT_BANK_1_SPEC: 5.888
+  response: 7E80562137302E0
+- expected_values:
+    IBIZA_CAM_ADJ_INT_BANK_1_SPEC: 6.104
+  response: 7E80562137302FB
+- expected_values:
+    IBIZA_CAM_ADJ_INT_BANK_1_SPEC: -18.408
+  response: 7E805621373F703
+- expected_values:
+    IBIZA_CAM_ADJ_INT_BANK_1_SPEC: -14.048
+  response: 7E805621373F924

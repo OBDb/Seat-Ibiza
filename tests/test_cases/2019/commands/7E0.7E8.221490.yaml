@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221490
+test_cases:
+- expected_values:
+    IBIZA_BRAKE_BOOSTER_ACT: 720.06891
+  response: '7E8056214904802'
+- expected_values:
+    IBIZA_BRAKE_BOOSTER_ACT: 759.99027
+  response: 7E8056214904C00
+- expected_values:
+    IBIZA_BRAKE_BOOSTER_ACT: 799.9507
+  response: 7E8056214904FFF
+- expected_values:
+    IBIZA_BRAKE_BOOSTER_ACT: 799.98976
+  response: '7E8056214905000'

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2216EC
+test_cases:
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3239.6
+  response: 7E8056216EC3F46
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3249.2
+  response: 7E8056216EC3F76
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3255.4
+  response: 7E8056216EC3F95
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3256.4
+  response: 7E8056216EC3F9A
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3258
+  response: 7E8056216EC3FA2
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3263.2
+  response: 7E8056216EC3FBC
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3267.4
+  response: 7E8056216EC3FD1
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3267.6
+  response: 7E8056216EC3FD2
+- expected_values:
+    IBIZA_CHG_P_REGULATOR_LO: 3283.8
+  response: 7E8056216EC4023

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    IBIZA_CLR_DIST: 10541
+  response: 7E80562F431292D
+- expected_values:
+    IBIZA_CLR_DIST: 10571
+  response: 7E80562F431294B

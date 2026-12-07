@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22128C
+test_cases:
+- expected_values:
+    IBIZA_AVG_INJ_TIME: 0.124
+  response: 7E80762128C00000136
+- expected_values:
+    IBIZA_AVG_INJ_TIME: 0.3896
+  response: 7E80762128C000003CE
+- expected_values:
+    IBIZA_AVG_INJ_TIME: 0.8216
+  response: 7E80762128C00000806
+- expected_values:
+    IBIZA_AVG_INJ_TIME: 1.304
+  response: 7E80762128C00000CBC

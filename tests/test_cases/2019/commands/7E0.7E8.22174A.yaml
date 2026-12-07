@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -14.21653
+  response: 7E80562174AFD79
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -14.17258
+  response: 7E80562174AFD7B
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -14.10667
+  response: 7E80562174AFD7E
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -13.97483
+  response: 7E80562174AFD84
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -13.90891
+  response: 7E80562174AFD87
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -13.79904
+  response: 7E80562174AFD8C
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -13.53537
+  response: 7E80562174AFD98
+- expected_values:
+    IBIZA_EXH_CAM_ADPT_BIAS: -13.49142
+  response: 7E80562174AFD9A

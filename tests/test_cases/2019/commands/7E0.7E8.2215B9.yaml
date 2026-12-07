@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215B9
+test_cases:
+- expected_values:
+    IBIZA_OIL_LEVEL_AVG: 22.104
+  response: 7E8056215B91596
+- expected_values:
+    IBIZA_OIL_LEVEL_AVG: 22.544
+  response: 7E8056215B91604
+- expected_values:
+    IBIZA_OIL_LEVEL_AVG: 23.456
+  response: 7E8056215B916E8

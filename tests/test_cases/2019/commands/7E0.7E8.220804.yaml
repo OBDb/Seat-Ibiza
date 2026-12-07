@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220804
+test_cases:
+- expected_values:
+    IBIZA_GPF_OIL_ASH_LOAD: 3.92157
+  response: 7E8046208040A

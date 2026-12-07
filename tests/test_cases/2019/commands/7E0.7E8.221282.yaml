@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221282
+test_cases:
+- expected_values:
+    IBIZA_EXHAUST_GAS_T_BEFORE_CATALYST: 372.25
+  response: 7E8056212826E95
+- expected_values:
+    IBIZA_EXHAUST_GAS_T_BEFORE_CATALYST: 480.45
+  response: 7E80562128283B7
+- expected_values:
+    IBIZA_EXHAUST_GAS_T_BEFORE_CATALYST: 481.73
+  response: 7E80562128283F7
+- expected_values:
+    IBIZA_EXHAUST_GAS_T_BEFORE_CATALYST: 574.15
+  response: '7E8056212829604'
+- expected_values:
+    IBIZA_EXHAUST_GAS_T_BEFORE_CATALYST: 622.27
+  response: 7E8056212829F6A

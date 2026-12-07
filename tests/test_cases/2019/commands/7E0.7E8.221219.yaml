@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221219
+test_cases:
+- expected_values:
+    IBIZA_BOOST_REGULATION_CMD: 89.76921
+  response: 7E8056212190EF6
+- expected_values:
+    IBIZA_BOOST_REGULATION_CMD: 100
+  response: 7E805621219143A
+- expected_values:
+    IBIZA_BOOST_REGULATION_CMD: 100
+  response: 7E8056212191C40
+- expected_values:
+    IBIZA_BOOST_REGULATION_CMD: 100
+  response: '7E8056212192143'

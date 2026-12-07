@@ -1,0 +1,26 @@
+command_id: 713.77D.221800|fc=1
+test_cases:
+- expected_values:
+    IBIZA_FL_VSS_V2: 92.6
+  response: |-
+    77D100F621800039E02
+    77D21000000009E009E
+    77D22009EAAAAAAAAAA
+- expected_values:
+    IBIZA_FL_VSS_V2: 100.3
+  response: |-
+    77D100F62180003EB02
+    77D21000000FFFEFFFE
+    77D22FFFEAAAAAAAAAA
+- expected_values:
+    IBIZA_FL_VSS_V2: 102.3
+  response: |-
+    77D100F62180003FF02
+    77D21000000009E009E
+    77D22009EAAAAAAAAAA
+- expected_values:
+    IBIZA_FL_VSS_V2: 102.4
+  response: |-
+    77D100F621800040002
+    77D21000000009E009E
+    77D22009EAAAAAAAAAA

@@ -4,11 +4,11 @@ test_cases:
     IBIZA_ACT_TURBO_BOOST: 92.54688
   response: 7E8056211F02E46
 - expected_values:
-    IBIZA_ACT_TURBO_BOOST: 93.98438
-  response: 7E8056211F02EFE
-- expected_values:
     IBIZA_ACT_TURBO_BOOST: 94
   response: 7E8056211F02F00
+- expected_values:
+    IBIZA_ACT_TURBO_BOOST: 95.99219
+  response: 7E8056211F02FFF
 - expected_values:
     IBIZA_ACT_TURBO_BOOST: 184.75781
   response: 7E8056211F05C61

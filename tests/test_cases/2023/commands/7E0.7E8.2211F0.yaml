@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
-    IBIZA_ACT_TURBO_BOOST: 92.54688
-  response: 7E8056211F02E46
+    IBIZA_ACT_TURBO_BOOST: 89.92969
+  response: 7E8056211F02CF7
+- expected_values:
+    IBIZA_ACT_TURBO_BOOST: 90.47656
+  response: 7E8056211F02D3D
 - expected_values:
     IBIZA_ACT_TURBO_BOOST: 94
   response: 7E8056211F02F00

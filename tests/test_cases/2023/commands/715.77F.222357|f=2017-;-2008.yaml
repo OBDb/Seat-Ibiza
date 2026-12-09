@@ -1,4 +1,4 @@
-command_id: 715.77F.222357
+command_id: 715.77F.222357|f=2017-;-2008
 test_cases:
 - expected_values:
     IBIZA_CRASH_CNT_ROLL: 0

@@ -181,7 +181,7 @@
   "signals": [
     {"id": "IBIZA_FLV", "path": "Fuel", "fmt": { "len": 16, "max": 255, "div": 8, "unit": "liters" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "22B0"}, "freq": 30,
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "22B0"}, "freq": 30, "filter": { "to": 2008, "from": 2017 },
   "signals": [
     {"id": "IBIZA_FLI_VOL", "path": "Fuel", "fmt": {"bix": 336, "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel level, volume"}
   ]},
@@ -205,7 +205,7 @@
   "signals": [
     {"id": "IBIZA_CRASH_CNT_REAR", "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, rear"}
   ]},
-{ "hdr": "715", "rax": "77F", "cmd": {"22": "2357"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022], "from": 2024 },
+{ "hdr": "715", "rax": "77F", "cmd": {"22": "2357"}, "freq": 3600, "filter": { "to": 2008, "from": 2017 }, "dbgfilter": { "to": 2018, "years": [2020, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "IBIZA_CRASH_CNT_ROLL", "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, rollover"}
   ]},

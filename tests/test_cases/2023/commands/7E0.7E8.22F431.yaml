@@ -7,8 +7,8 @@ test_cases:
     IBIZA_CLR_DIST: 287
   response: 7E80562F431011F
 - expected_values:
-    IBIZA_CLR_DIST: 1114
-  response: 7E80562F431045A
-- expected_values:
     IBIZA_CLR_DIST: 1271
   response: 7E80562F43104F7
+- expected_values:
+    IBIZA_CLR_DIST: 1338
+  response: 7E80562F431053A

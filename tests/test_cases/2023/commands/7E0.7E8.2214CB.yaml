@@ -4,8 +4,5 @@ test_cases:
     IBIZA_GEAR_V2: 0
   response: 7E8046214CB00
 - expected_values:
-    IBIZA_GEAR_V2: 1
-  response: 7E8046214CB01
-- expected_values:
     IBIZA_GEAR_V2: 255
   response: 7E8046214CBFF

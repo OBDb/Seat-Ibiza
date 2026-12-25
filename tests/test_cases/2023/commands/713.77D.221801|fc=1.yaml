@@ -21,6 +21,12 @@ test_cases:
 - expected_values:
     IBIZA_FR_VSS_V2: 0
   response: |-
+    77D100F621801000002
+    77D210007010FFD11CE
+    77D22111FAAAAAAAAAA
+- expected_values:
+    IBIZA_FR_VSS_V2: 0
+  response: |-
     77D100F621801000006
     77D2100000100000000
     77D220000AAAAAAAAAA

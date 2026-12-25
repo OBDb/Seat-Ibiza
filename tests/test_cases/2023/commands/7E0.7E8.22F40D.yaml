@@ -4,8 +4,8 @@ test_cases:
     IBIZA_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    IBIZA_VSS: 86
-  response: 7E80462F40D56
+    IBIZA_VSS: 111
+  response: 7E80462F40D6F
 - expected_values:
     IBIZA_VSS: null
   response: 7E80462F40DFF

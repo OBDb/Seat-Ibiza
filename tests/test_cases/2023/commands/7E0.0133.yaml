@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     BARO: 94
   response: 7E80341335E
+- expected_values:
+    BARO: 95
+  response: 7E80341335F

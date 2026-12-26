@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     IBIZA_ANALYSIS_CLU_1_T_2: 427.2
   response: '7E90762106770530500'
+- expected_values:
+    IBIZA_ANALYSIS_CLU_1_T_2: 495.68
+  response: 7E907621067D0600500

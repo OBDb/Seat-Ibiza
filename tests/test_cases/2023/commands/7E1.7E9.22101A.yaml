@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     IBIZA_PQ35_ODO_3: 15851
   response: 7E90762101AEB3D0000
+- expected_values:
+    IBIZA_PQ35_ODO_3: 17134
+  response: 7E90762101AEE420000

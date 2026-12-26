@@ -4,6 +4,9 @@ test_cases:
     IBIZA_MQB_TCM_ODO_2: 16285.7
   response: 7E907623887297C0200
 - expected_values:
+    IBIZA_MQB_TCM_ODO_2: 16695.3
+  response: 7E907623887298C0200
+- expected_values:
     IBIZA_MQB_TCM_ODO_2: 15356.1
   response: 7E907623887D9570200
 - expected_values:

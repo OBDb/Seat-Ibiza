@@ -4,11 +4,11 @@ test_cases:
     IBIZA_ALTERNATOR_LOAD: 19.35
   response: 7E80562101C078F
 - expected_values:
+    IBIZA_ALTERNATOR_LOAD: 22.57
+  response: 7E80562101C08D1
+- expected_values:
     IBIZA_ALTERNATOR_LOAD: 25.79
   response: 7E80562101C0A13
 - expected_values:
-    IBIZA_ALTERNATOR_LOAD: 35.46
-  response: 7E80562101C0DDA
-- expected_values:
-    IBIZA_ALTERNATOR_LOAD: 45.12
-  response: 7E80562101C11A0
+    IBIZA_ALTERNATOR_LOAD: 48.34
+  response: 7E80562101C12E2

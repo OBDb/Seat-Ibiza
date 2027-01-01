@@ -13,11 +13,11 @@ test_cases:
     IBIZA_ODO_HD: 15653.41
   response: 7E80762116000EEDA22
 - expected_values:
-    IBIZA_ODO_HD: 15738.029
-  response: 7E80762116000F024AD
-- expected_values:
     IBIZA_ODO_HD: 16600.643
   response: 7E80762116000FD4E43
 - expected_values:
     IBIZA_ODO_HD: 17021.168
   response: 7E8076211600103B8F0
+- expected_values:
+    IBIZA_ODO_HD: 17040.085
+  response: 7E807621160010402D5

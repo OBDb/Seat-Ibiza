@@ -7,8 +7,8 @@ test_cases:
     IBIZA_ACCEL_PEDAL_SENS_1_V: 716.6
   response: 7E80562102A0DFF
 - expected_values:
-    IBIZA_ACCEL_PEDAL_SENS_1_V: 1445.6
-  response: 7E80562102A1C3C
+    IBIZA_ACCEL_PEDAL_SENS_1_V: 717.8
+  response: 7E80562102A0E05
 - expected_values:
     IBIZA_ACCEL_PEDAL_SENS_1_V: 3809.4
   response: 7E80562102A4A67

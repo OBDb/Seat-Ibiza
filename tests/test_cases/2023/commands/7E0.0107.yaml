@@ -4,5 +4,5 @@ test_cases:
     LONGFT1: -1.5625
   response: 7E80341077E
 - expected_values:
-    LONGFT1: 9.375
-  response: 7E80341078C
+    LONGFT1: 12.5
+  response: '7E803410790'

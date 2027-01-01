@@ -7,8 +7,14 @@ test_cases:
     IBIZA_MISFIRES_1000REV_C3: 1
   response: '7E8056211480001'
 - expected_values:
+    IBIZA_MISFIRES_1000REV_C3: 2
+  response: '7E8056211480002'
+- expected_values:
     IBIZA_MISFIRES_1000REV_C3: 3
   response: '7E8056211480003'
+- expected_values:
+    IBIZA_MISFIRES_1000REV_C3: 4
+  response: '7E8056211480004'
 - expected_values:
     IBIZA_MISFIRES_1000REV_C3: 6
   response: '7E8056211480006'

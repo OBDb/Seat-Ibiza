@@ -13,6 +13,9 @@ test_cases:
     IBIZA_SSB_VT: 14.4
   response: 77A04622A0026
 - expected_values:
+    IBIZA_SSB_VT: 14.5
+  response: 77A04622A0027
+- expected_values:
     IBIZA_SSB_VT: 14.7
   response: 77A04622A0029
 - expected_values:
